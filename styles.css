@@ -177,8 +177,44 @@ h1 {
 }
 
 /* ===================== WORK ===================== */
-.facets { display: block; }
+.facets { display: grid; gap: clamp(1.25rem, 3vw, 1.75rem); }
 .card-work { width: 100%; }
+
+/* ===================== WORK WITH ME ===================== */
+.card-hire { border-color: rgba(255, 122, 77, 0.22); }
+.hire-intro {
+	margin: 0 0 1.4rem;
+	font-size: 1rem;
+	color: var(--text-dim);
+}
+.offers {
+	list-style: none;
+	margin: 0 0 1.6rem;
+	padding: 0;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1.25rem 1.5rem;
+}
+.offers h3 {
+	font-family: var(--display);
+	font-weight: 500;
+	font-size: 1.05rem;
+	letter-spacing: -0.01em;
+	margin: 0 0 0.3rem;
+	line-height: 1.25;
+}
+.offers p { margin: 0; font-size: 0.92rem; color: var(--text-dim); line-height: 1.55; }
+.hire-cta {
+	display: inline-block;
+	padding: 0.6rem 1.1rem;
+	border: 1px solid rgba(255, 122, 77, 0.5);
+	border-radius: 999px;
+	color: var(--accent);
+	text-decoration: none;
+	font-size: 0.95rem;
+	transition: background .2s ease, color .2s ease;
+}
+.hire-cta:hover { background: var(--accent); color: var(--bg); }
 
 .card {
 	position: relative;
@@ -334,5 +370,6 @@ h1 {
 	.facets {
 		grid-template-columns: 1fr;
 	}
+	.offers { grid-template-columns: 1fr; }
 	.tl-head { justify-content: flex-start; }
 }
